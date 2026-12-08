@@ -5,7 +5,7 @@ Bộ sưu tập **40 mẫu PowerPoint (.pptx) tiếng Việt miễn phí 100%** 
 ### Ủng hộ tác giả lon Monster tiếp sức nha
 
 <p align="center">
-  <img src="release/assets/qr_monster_support.png" alt="Quét mã VietQR ủng hộ tác giả lon Monster" width="760" />
+  <img src="release/assets/qr_monster_support.png" alt="Quét mã VietQR ủng hộ tác giả lon Monster" width="520" />
 </p>
 
 <p align="center">
