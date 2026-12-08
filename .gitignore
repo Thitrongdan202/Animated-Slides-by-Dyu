@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*.tmp
+~$*.pptx
+.venv/
+template/
+exports_mp4/
+build_cache/
+assets/
+engine/
+themes/
+tools/
