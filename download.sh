@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # MorphSlides Studio - Bash Interactive Downloader (macOS / Linux)
-# Usage: curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/main/download.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Animated-Slides-by-Dyu/main/download.sh | bash
 
 set -u
 
-DEFAULT_MANIFEST_URL="https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/main/manifest.json"
+DEFAULT_MANIFEST_URL="https://raw.githubusercontent.com/Thitrongdan202/Animated-Slides-by-Dyu/main/manifest.json"
 DEST_ROOT="${PPT_DEST_DIR:-$(pwd)/Powerpoint-Templates}"
 
 if ! command -v curl >/dev/null 2>&1; then
@@ -65,7 +65,7 @@ mode = sys.argv[2]
 with open(manifest_path, "r", encoding="utf-8") as fh:
     data = json.load(fh)
 
-repo = data.get("repo") or "Thitrongdan202/Powerpoint-template"
+repo = data.get("repo") or "Thitrongdan202/Animated-Slides-by-Dyu"
 branch = data.get("branch") or "main"
 cats = data.get("categories", [])
 

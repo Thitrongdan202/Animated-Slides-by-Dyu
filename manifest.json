@@ -1,9 +1,9 @@
 {
   "branch": "main",
-  "repo": "Thitrongdan202/Powerpoint-template",
-  "version": "1.0.0",
-  "total_templates": 40,
-  "total_slides": 986,
+  "repo": "Thitrongdan202/Animated-Slides-by-Dyu",
+  "version": "2.0.0",
+  "total_templates": 60,
+  "total_slides": 1474,
   "categories": [
     {
       "id": "01",
@@ -160,19 +160,169 @@
           "preview_path": "release/previews/01_Chiikawa_Flagship/15_Chiikawa_Friends_Orbital/demo.gif",
           "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/15_Chiikawa_Friends_Orbital/contact_sheet.jpg",
           "size_kb": 12919
+        },
+        {
+          "name": "16 - Rainy Glass Mood",
+          "filename": "16_Rainy_Glass_Mood.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 26,
+          "template_path": "release/01_Chiikawa_Flagship/16_Rainy_Glass_Mood.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/16_Rainy_Glass_Mood/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/16_Rainy_Glass_Mood/contact_sheet.jpg",
+          "size_kb": 14648
+        },
+        {
+          "name": "17 - Poolside Ripple Summer",
+          "filename": "17_Poolside_Ripple_Summer.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 26,
+          "template_path": "release/01_Chiikawa_Flagship/17_Poolside_Ripple_Summer.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/17_Poolside_Ripple_Summer/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/17_Poolside_Ripple_Summer/contact_sheet.jpg",
+          "size_kb": 18218
+        },
+        {
+          "name": "18 - Midnight Lofi Study",
+          "filename": "18_Midnight_Lofi_Study.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 26,
+          "template_path": "release/01_Chiikawa_Flagship/18_Midnight_Lofi_Study.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/18_Midnight_Lofi_Study/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/18_Midnight_Lofi_Study/contact_sheet.jpg",
+          "size_kb": 15199
+        },
+        {
+          "name": "19 - Sunset 35mm Storyboard",
+          "filename": "19_Sunset_35mm_Storyboard.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 26,
+          "template_path": "release/01_Chiikawa_Flagship/19_Sunset_35mm_Storyboard.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/19_Sunset_35mm_Storyboard/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/19_Sunset_35mm_Storyboard/contact_sheet.jpg",
+          "size_kb": 17733
+        },
+        {
+          "name": "20 - Mythic Idol Photocard",
+          "filename": "20_Mythic_Idol_Photocard.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/20_Mythic_Idol_Photocard.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/20_Mythic_Idol_Photocard/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/20_Mythic_Idol_Photocard/contact_sheet.jpg",
+          "size_kb": 14743
+        },
+        {
+          "name": "21 - Chiikawa Bento Grid",
+          "filename": "21_Chiikawa_Bento_Grid.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/21_Chiikawa_Bento_Grid.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/21_Chiikawa_Bento_Grid/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/21_Chiikawa_Bento_Grid/contact_sheet.jpg",
+          "size_kb": 21474
+        },
+        {
+          "name": "22 - Hachiware Corkboard Scrapbook",
+          "filename": "22_Hachiware_Corkboard_Scrapbook.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/22_Hachiware_Corkboard_Scrapbook.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/22_Hachiware_Corkboard_Scrapbook/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/22_Hachiware_Corkboard_Scrapbook/contact_sheet.jpg",
+          "size_kb": 19525
+        },
+        {
+          "name": "23 - Chiikawa Snowglobe Winter",
+          "filename": "23_Chiikawa_Snowglobe_Winter.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/23_Chiikawa_Snowglobe_Winter.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/23_Chiikawa_Snowglobe_Winter/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/23_Chiikawa_Snowglobe_Winter/contact_sheet.jpg",
+          "size_kb": 26803
+        },
+        {
+          "name": "24 - Usagi Arcade Pixel Quest",
+          "filename": "24_Usagi_Arcade_Pixel_Quest.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/24_Usagi_Arcade_Pixel_Quest.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/24_Usagi_Arcade_Pixel_Quest/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/24_Usagi_Arcade_Pixel_Quest/contact_sheet.jpg",
+          "size_kb": 30719
+        },
+        {
+          "name": "25 - Furuhonya Open Book",
+          "filename": "25_Furuhonya_Open_Book.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/25_Furuhonya_Open_Book.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/25_Furuhonya_Open_Book/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/25_Furuhonya_Open_Book/contact_sheet.jpg",
+          "size_kb": 18006
+        },
+        {
+          "name": "26 - Chiikawa Social Chat UI",
+          "filename": "26_Chiikawa_Social_Chat_UI.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/26_Chiikawa_Social_Chat_UI.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/26_Chiikawa_Social_Chat_UI/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/26_Chiikawa_Social_Chat_UI/contact_sheet.jpg",
+          "size_kb": 18309
+        },
+        {
+          "name": "27 - Shisa Ramen Night Market",
+          "filename": "27_Shisa_Ramen_Night_Market.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/27_Shisa_Ramen_Night_Market.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/27_Shisa_Ramen_Night_Market/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/27_Shisa_Ramen_Night_Market/contact_sheet.jpg",
+          "size_kb": 25553
+        },
+        {
+          "name": "28 - Momonga Vanity Mirror",
+          "filename": "28_Momonga_Vanity_Mirror.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 22,
+          "template_path": "release/01_Chiikawa_Flagship/28_Momonga_Vanity_Mirror.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/28_Momonga_Vanity_Mirror/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/28_Momonga_Vanity_Mirror/contact_sheet.jpg",
+          "size_kb": 13136
+        },
+        {
+          "name": "29 - Chiikawa Subway Journey",
+          "filename": "29_Chiikawa_Subway_Journey.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 24,
+          "template_path": "release/01_Chiikawa_Flagship/29_Chiikawa_Subway_Journey.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/29_Chiikawa_Subway_Journey/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/29_Chiikawa_Subway_Journey/contact_sheet.jpg",
+          "size_kb": 18937
+        },
+        {
+          "name": "30 - Chiikawa Swiss Thesis Pro",
+          "filename": "30_Chiikawa_Swiss_Thesis_Pro.pptx",
+          "subgroup": "Chiikawa Flagship",
+          "slides": 26,
+          "template_path": "release/01_Chiikawa_Flagship/30_Chiikawa_Swiss_Thesis_Pro.pptx",
+          "preview_path": "release/previews/01_Chiikawa_Flagship/30_Chiikawa_Swiss_Thesis_Pro/demo.gif",
+          "contact_sheet_path": "release/previews/01_Chiikawa_Flagship/30_Chiikawa_Swiss_Thesis_Pro/contact_sheet.jpg",
+          "size_kb": 18691
         }
       ]
     },
     {
       "id": "02",
       "slug": "02_Aesthetic_And_Domains",
-      "name": "Aesthetic & Đa chủ đề",
+      "name": "Ngành nghề & Aesthetic",
       "path": "release/02_Aesthetic_And_Domains",
       "items": [
         {
           "name": "31 - Apex Executive Business",
           "filename": "31_Apex_Executive_Business.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 25,
           "template_path": "release/02_Aesthetic_And_Domains/31_Apex_Executive_Business.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/31_Apex_Executive_Business/demo.gif",
@@ -182,7 +332,7 @@
         {
           "name": "32 - Blueprint CAD Architect",
           "filename": "32_Blueprint_CAD_Architect.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/32_Blueprint_CAD_Architect.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/32_Blueprint_CAD_Architect/demo.gif",
@@ -192,7 +342,7 @@
         {
           "name": "33 - Lex Chambers Law",
           "filename": "33_Lex_Chambers_Law.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/33_Lex_Chambers_Law.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/33_Lex_Chambers_Law/demo.gif",
@@ -202,7 +352,7 @@
         {
           "name": "34 - Neural Core AI Tech",
           "filename": "34_Neural_Core_AI_Tech.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 25,
           "template_path": "release/02_Aesthetic_And_Domains/34_Neural_Core_AI_Tech.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/34_Neural_Core_AI_Tech/demo.gif",
@@ -212,7 +362,7 @@
         {
           "name": "35 - Vitalis Clinical Med",
           "filename": "35_Vitalis_Clinical_Med.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/35_Vitalis_Clinical_Med.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/35_Vitalis_Clinical_Med/demo.gif",
@@ -222,7 +372,7 @@
         {
           "name": "36 - Atelier Classroom Edu",
           "filename": "36_Atelier_Classroom_Edu.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/36_Atelier_Classroom_Edu.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/36_Atelier_Classroom_Edu/demo.gif",
@@ -232,7 +382,7 @@
         {
           "name": "37 - Quantum Lab Science",
           "filename": "37_Quantum_Lab_Science.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/37_Quantum_Lab_Science.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/37_Quantum_Lab_Science/demo.gif",
@@ -242,7 +392,7 @@
         {
           "name": "38 - Deep Cosmos Odyssey",
           "filename": "38_Deep_Cosmos_Odyssey.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 25,
           "template_path": "release/02_Aesthetic_And_Domains/38_Deep_Cosmos_Odyssey.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/38_Deep_Cosmos_Odyssey/demo.gif",
@@ -252,7 +402,7 @@
         {
           "name": "39 - Wild Canopy Botanical",
           "filename": "39_Wild_Canopy_Botanical.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/39_Wild_Canopy_Botanical.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/39_Wild_Canopy_Botanical/demo.gif",
@@ -262,7 +412,7 @@
         {
           "name": "40 - Zero Carbon ESG",
           "filename": "40_Zero_Carbon_ESG.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/40_Zero_Carbon_ESG.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/40_Zero_Carbon_ESG/demo.gif",
@@ -272,7 +422,7 @@
         {
           "name": "41 - Auteur Noir Cinema",
           "filename": "41_Auteur_Noir_Cinema.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/41_Auteur_Noir_Cinema.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/41_Auteur_Noir_Cinema/demo.gif",
@@ -282,7 +432,7 @@
         {
           "name": "42 - Wanderlust Atlas Travel",
           "filename": "42_Wanderlust_Atlas_Travel.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/42_Wanderlust_Atlas_Travel.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/42_Wanderlust_Atlas_Travel/demo.gif",
@@ -292,7 +442,7 @@
         {
           "name": "43 - Horizon 4K Gallery",
           "filename": "43_Horizon_4K_Gallery.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/43_Horizon_4K_Gallery.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/43_Horizon_4K_Gallery/demo.gif",
@@ -302,7 +452,7 @@
         {
           "name": "44 - Museum Chronicle History",
           "filename": "44_Museum_Chronicle_History.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 25,
           "template_path": "release/02_Aesthetic_And_Domains/44_Museum_Chronicle_History.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/44_Museum_Chronicle_History/demo.gif",
@@ -312,7 +462,7 @@
         {
           "name": "45 - Artisan Bistro Culinary",
           "filename": "45_Artisan_Bistro_Culinary.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/45_Artisan_Bistro_Culinary.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/45_Artisan_Bistro_Culinary/demo.gif",
@@ -322,7 +472,7 @@
         {
           "name": "46 - Celestial Sky Anime",
           "filename": "46_Celestial_Sky_Anime.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/46_Celestial_Sky_Anime.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/46_Celestial_Sky_Anime/demo.gif",
@@ -332,7 +482,7 @@
         {
           "name": "47 - Neo Tokyo Cyber Anime",
           "filename": "47_Neo_Tokyo_Cyber_Anime.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/47_Neo_Tokyo_Cyber_Anime.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/47_Neo_Tokyo_Cyber_Anime/demo.gif",
@@ -342,7 +492,7 @@
         {
           "name": "48 - Aura Mindful Wellness",
           "filename": "48_Aura_Mindful_Wellness.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/48_Aura_Mindful_Wellness.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/48_Aura_Mindful_Wellness/demo.gif",
@@ -352,7 +502,7 @@
         {
           "name": "49 - Maison Editorial Fashion",
           "filename": "49_Maison_Editorial_Fashion.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/49_Maison_Editorial_Fashion.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/49_Maison_Editorial_Fashion/demo.gif",
@@ -362,7 +512,7 @@
         {
           "name": "50 - Vinyl Pulse Music",
           "filename": "50_Vinyl_Pulse_Music.pptx",
-          "subgroup": "Aesthetic & Đa chủ đề",
+          "subgroup": "Ngành nghề & Aesthetic",
           "slides": 24,
           "template_path": "release/02_Aesthetic_And_Domains/50_Vinyl_Pulse_Music.pptx",
           "preview_path": "release/previews/02_Aesthetic_And_Domains/50_Vinyl_Pulse_Music/demo.gif",
@@ -388,6 +538,16 @@
           "size_kb": 5064
         },
         {
+          "name": "52 - Raining Night Cat Window",
+          "filename": "52_Raining_Night_Cat_Window.pptx",
+          "subgroup": "Mèo Cute Cozy",
+          "slides": 24,
+          "template_path": "release/03_Cozy_Cats/52_Raining_Night_Cat_Window.pptx",
+          "preview_path": "release/previews/03_Cozy_Cats/52_Raining_Night_Cat_Window/demo.gif",
+          "contact_sheet_path": "release/previews/03_Cozy_Cats/52_Raining_Night_Cat_Window/contact_sheet.jpg",
+          "size_kb": 5522
+        },
+        {
           "name": "53 - Book Cat Library",
           "filename": "53_Book_Cat_Library.pptx",
           "subgroup": "Mèo Cute Cozy",
@@ -396,6 +556,36 @@
           "preview_path": "release/previews/03_Cozy_Cats/53_Book_Cat_Library/demo.gif",
           "contact_sheet_path": "release/previews/03_Cozy_Cats/53_Book_Cat_Library/contact_sheet.jpg",
           "size_kb": 5349
+        },
+        {
+          "name": "54 - Autumn Camp Forest",
+          "filename": "54_Autumn_Camp_Forest.pptx",
+          "subgroup": "Mèo Cute Cozy",
+          "slides": 24,
+          "template_path": "release/03_Cozy_Cats/54_Autumn_Camp_Forest.pptx",
+          "preview_path": "release/previews/03_Cozy_Cats/54_Autumn_Camp_Forest/demo.gif",
+          "contact_sheet_path": "release/previews/03_Cozy_Cats/54_Autumn_Camp_Forest/contact_sheet.jpg",
+          "size_kb": 4925
+        },
+        {
+          "name": "55 - Winter Fireplace Warmth",
+          "filename": "55_Winter_Fireplace_Warmth.pptx",
+          "subgroup": "Mèo Cute Cozy",
+          "slides": 24,
+          "template_path": "release/03_Cozy_Cats/55_Winter_Fireplace_Warmth.pptx",
+          "preview_path": "release/previews/03_Cozy_Cats/55_Winter_Fireplace_Warmth/demo.gif",
+          "contact_sheet_path": "release/previews/03_Cozy_Cats/55_Winter_Fireplace_Warmth/contact_sheet.jpg",
+          "size_kb": 5233
+        },
+        {
+          "name": "56 - Cat And Plants Garden",
+          "filename": "56_Cat_And_Plants_Garden.pptx",
+          "subgroup": "Mèo Cute Cozy",
+          "slides": 24,
+          "template_path": "release/03_Cozy_Cats/56_Cat_And_Plants_Garden.pptx",
+          "preview_path": "release/previews/03_Cozy_Cats/56_Cat_And_Plants_Garden/demo.gif",
+          "contact_sheet_path": "release/previews/03_Cozy_Cats/56_Cat_And_Plants_Garden/contact_sheet.jpg",
+          "size_kb": 6484
         },
         {
           "name": "57 - Lofi Cat Study Space",
@@ -426,6 +616,16 @@
           "preview_path": "release/previews/03_Cozy_Cats/59_Cat_Kitchen_Sweet/demo.gif",
           "contact_sheet_path": "release/previews/03_Cozy_Cats/59_Cat_Kitchen_Sweet/contact_sheet.jpg",
           "size_kb": 5267
+        },
+        {
+          "name": "60 - Starlight Dream Lighthouse",
+          "filename": "60_Starlight_Dream_Lighthouse.pptx",
+          "subgroup": "Mèo Cute Cozy",
+          "slides": 24,
+          "template_path": "release/03_Cozy_Cats/60_Starlight_Dream_Lighthouse.pptx",
+          "preview_path": "release/previews/03_Cozy_Cats/60_Starlight_Dream_Lighthouse/demo.gif",
+          "contact_sheet_path": "release/previews/03_Cozy_Cats/60_Starlight_Dream_Lighthouse/contact_sheet.jpg",
+          "size_kb": 4475
         }
       ]
     }

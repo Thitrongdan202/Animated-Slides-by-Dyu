@@ -1,5 +1,5 @@
 ﻿# MorphSlides Studio - PowerShell Interactive Downloader
-# Usage: irm https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/main/download.ps1 | iex
+# Usage: irm https://raw.githubusercontent.com/Thitrongdan202/Animated-Slides-by-Dyu/main/download.ps1 | iex
 
 $ErrorActionPreference = "Stop"
 
@@ -17,7 +17,7 @@ try {
 } catch {
 }
 
-$DefaultManifestUrl = "https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/main/manifest.json"
+$DefaultManifestUrl = "https://raw.githubusercontent.com/Thitrongdan202/Animated-Slides-by-Dyu/main/manifest.json"
 
 function Encode-UrlPath {
     param([Parameter(Mandatory = $true)][string]$RelativePath)
@@ -113,7 +113,7 @@ function Start-TemplateDownloader {
         return
     }
 
-    $repo = if ($manifest.repo) { [string]$manifest.repo } else { "Thitrongdan202/Powerpoint-template" }
+    $repo = if ($manifest.repo) { [string]$manifest.repo } else { "Thitrongdan202/Animated-Slides-by-Dyu" }
     $branch = if ($manifest.branch) { [string]$manifest.branch } else { "main" }
     $destRoot = if (-not [string]::IsNullOrWhiteSpace($env:PPT_DEST_DIR)) {
         $env:PPT_DEST_DIR

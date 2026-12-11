@@ -1,6 +1,6 @@
-# Bộ 40 Template PowerPoint Hiệu Ứng Mượt (Miễn Phí)
+# Bộ 60 Template PowerPoint Hiệu Ứng Mượt (Miễn Phí)
 
-Bộ sưu tập **40 mẫu PowerPoint (.pptx) tiếng Việt miễn phí 100%** (986 slide chuẩn 16:9) với **Chiikawa Flagship** làm điểm nhấn, chuyển cảnh **Morph (`p159:morph`)** êm mượt, **biểu đồ Excel/vector chạy tức thì không lag**, **GIF mèo/nhân vật dễ thương không trùng lặp**, cùng trọn bộ **font tiếng Việt miễn phí đi kèm trong [`fonts/`](fonts/)**.
+Bộ sưu tập đầy đủ **60 mẫu PowerPoint (.pptx) tiếng Việt miễn phí 100%** (1.474 slide chuẩn 16:9) với **Chiikawa Flagship (30 mẫu)**, **Ngành nghề & Aesthetic (20 mẫu)** và **Mèo Cute Cozy (10 mẫu)** — tích hợp chuyển cảnh **Morph (`p159:morph`)** êm mượt, **biểu đồ Excel/vector chạy tức thì không lag**, **GIF động dễ thương không trùng lặp**, cùng trọn bộ **font tiếng Việt miễn phí đi kèm trong [`fonts/`](fonts/)**.
 
 ### Ủng hộ tác giả lon Monster tiếp sức nha
 
@@ -18,10 +18,10 @@ Bộ sưu tập **40 mẫu PowerPoint (.pptx) tiếng Việt miễn phí 100%** 
 
 | Nhóm | Bộ sưu tập | Thư mục | Số mẫu |
 | :---: | :--- | :--- | :---: |
-| `01` | [Chiikawa Flagship](#01_chiikawa_flagship) | `release/01_Chiikawa_Flagship/` | 15 |
+| `01` | [Chiikawa Flagship](#01_chiikawa_flagship) | `release/01_Chiikawa_Flagship/` | 30 |
 | `02` | [Ngành nghề & Aesthetic](#02_aesthetic_and_domains) | `release/02_Aesthetic_And_Domains/` | 20 |
-| `03` | [Mèo Cute Cozy](#03_cozy_cats) | `release/03_Cozy_Cats/` | 5 |
-| **Tổng** | **Trọn bộ phát hành v1.0** | `release/` (**284.06 MB** `.pptx`) | **40** |
+| `03` | [Mèo Cute Cozy](#03_cozy_cats) | `release/03_Cozy_Cats/` | 10 |
+| **Tổng** | **Trọn bộ phát hành v2.0** | `release/` (**594.93 MB** `.pptx` · **843.83 MB** kèm preview) | **60** |
 
 ---
 
@@ -30,16 +30,16 @@ Bộ sưu tập **40 mẫu PowerPoint (.pptx) tiếng Việt miễn phí 100%** 
 ### Cách 1 — Tải theo nhóm hoặc tải lẻ bằng 1 dòng lệnh
 - **Windows (PowerShell 5.1+ / PowerShell 7):**
 ```powershell
-irm https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/main/download.ps1 | iex
+irm https://raw.githubusercontent.com/Thitrongdan202/Animated-Slides-by-Dyu/main/download.ps1 | iex
 ```
 - **macOS / Linux (Terminal):**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/main/download.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Animated-Slides-by-Dyu/main/download.sh | bash
 ```
 
 ### Cách 2 — Tải trực tiếp trên GitHub
-- **Tải trọn bộ (ZIP):** [Tải gói phát hành `main` (.zip)](https://github.com/Thitrongdan202/Powerpoint-template/archive/refs/heads/main.zip)
-- **Tải lẻ từng mẫu:** Duyệt danh mục bên dưới và bấm vào liên kết **Tải file (.pptx)** ngay dưới ảnh xem trước của mẫu bạn thích.
+- **Tải trọn bộ (ZIP):** [Tải gói phát hành `main` (.zip)](https://github.com/Thitrongdan202/Animated-Slides-by-Dyu/archive/refs/heads/main.zip)
+- **Tải lẻ từng mẫu:** Duyệt danh mục bên dưới và bấm vào liên kết **Tải file (.pptx)** ngay dưới ảnh xem trước của từng bộ.
 
 ---
 
@@ -56,7 +56,7 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/
 ---
 
 <a id="01_chiikawa_flagship"></a>
-## 01 · Chiikawa Flagship (15 mẫu)
+## 01 · Chiikawa Flagship (30 mẫu)
 
 ### 01 · Chiikawa Pudding Picnic
 - **Số slide:** 26 slide (16:9) · **Dung lượng:** 7.54 MB
@@ -223,8 +223,203 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/
 
 ---
 
+### 16 · Rainy Glass Mood
+- **Số slide:** 26 slide (16:9) · **Dung lượng:** 14.30 MB
+- **Chuyển cảnh đặc trưng:** Kính mờ tối ngày mưa (`#101926`), Live Video mưa tự lặp trên 5 trang điểm nhấn & vệt giọt nước tiến độ (`!!rain_accent`)
+- **Hợp dùng cho:** Tâm lý học, cảm thụ nghệ thuật, nhật ký học tập, storytelling
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 16](release/previews/01_Chiikawa_Flagship/16_Rainy_Glass_Mood/demo.gif) | ![Contact Sheet 16](release/previews/01_Chiikawa_Flagship/16_Rainy_Glass_Mood/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 16_Rainy_Glass_Mood.pptx (14.30 MB)](release/01_Chiikawa_Flagship/16_Rainy_Glass_Mood.pptx)
+
+---
+
+### 17 · Poolside Ripple Summer
+- **Số slide:** 26 slide (16:9) · **Dung lượng:** 17.79 MB
+- **Chuyển cảnh đặc trưng:** Hồ bơi mùa hè ngọc lam, khung Vé Boarding Pass đục rãnh & phao tròn PFP (`!!float_ring_1..3`) trôi nổi ngoài lề
+- **Hợp dùng cho:** Sự kiện mùa hè, du lịch, camp sinh viên, tổng kết học kỳ hè
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 17](release/previews/01_Chiikawa_Flagship/17_Poolside_Ripple_Summer/demo.gif) | ![Contact Sheet 17](release/previews/01_Chiikawa_Flagship/17_Poolside_Ripple_Summer/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 17_Poolside_Ripple_Summer.pptx (17.79 MB)](release/01_Chiikawa_Flagship/17_Poolside_Ripple_Summer.pptx)
+
+---
+
+### 18 · Midnight Lofi Study
+- **Số slide:** 26 slide (16:9) · **Dung lượng:** 14.84 MB
+- **Chuyển cảnh đặc trưng:** Bảng điều khiển Lo-Fi Study đêm muộn (`#14182B`), thẻ Pomodoro & Live Video góc học tập chill
+- **Hợp dùng cho:** Chia sẻ phương pháp học, ôn thi, quản lý thời gian & studygram
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 18](release/previews/01_Chiikawa_Flagship/18_Midnight_Lofi_Study/demo.gif) | ![Contact Sheet 18](release/previews/01_Chiikawa_Flagship/18_Midnight_Lofi_Study/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 18_Midnight_Lofi_Study.pptx (14.84 MB)](release/01_Chiikawa_Flagship/18_Midnight_Lofi_Study.pptx)
+
+---
+
+### 19 · Sunset 35mm Storyboard
+- **Số slide:** 26 slide (16:9) · **Dung lượng:** 17.32 MB
+- **Chuyển cảnh đặc trưng:** Cuộn phim 35mm hoàng hôn (`#2B192E`), khung filmstrip trượt ngang bằng Morph & Live Video ánh chiều
+- **Hợp dùng cho:** Nhiếp ảnh, truyền thông, sản xuất video, storytelling & kỷ yếu
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 19](release/previews/01_Chiikawa_Flagship/19_Sunset_35mm_Storyboard/demo.gif) | ![Contact Sheet 19](release/previews/01_Chiikawa_Flagship/19_Sunset_35mm_Storyboard/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 19_Sunset_35mm_Storyboard.pptx (17.32 MB)](release/01_Chiikawa_Flagship/19_Sunset_35mm_Storyboard.pptx)
+
+---
+
+### 20 · Mythic Idol Photocard
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 14.40 MB
+- **Chuyển cảnh đặc trưng:** Sân khấu idol tím đêm ánh sao, thẻ Photocard bo góc sưu tầm & Live Video ánh đèn sân khấu
+- **Hợp dùng cho:** Giới thiệu nghệ sĩ/CLB, sự kiện âm nhạc, fandom & dự án sáng tạo
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 20](release/previews/01_Chiikawa_Flagship/20_Mythic_Idol_Photocard/demo.gif) | ![Contact Sheet 20](release/previews/01_Chiikawa_Flagship/20_Mythic_Idol_Photocard/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 20_Mythic_Idol_Photocard.pptx (14.40 MB)](release/01_Chiikawa_Flagship/20_Mythic_Idol_Photocard.pptx)
+
+---
+
+### 21 · Chiikawa Bento Grid
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 20.97 MB
+- **Chuyển cảnh đặc trưng:** Bố cục hộp cơm Bento hiện đại chia ô mô-đun bo mềm (`#FFFDF7`) + `4` biểu đồ trực quan
+- **Hợp dùng cho:** Tổng hợp kiến thức, review sản phẩm, báo cáo học tập & startup
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 21](release/previews/01_Chiikawa_Flagship/21_Chiikawa_Bento_Grid/demo.gif) | ![Contact Sheet 21](release/previews/01_Chiikawa_Flagship/21_Chiikawa_Bento_Grid/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 21_Chiikawa_Bento_Grid.pptx (20.97 MB)](release/01_Chiikawa_Flagship/21_Chiikawa_Bento_Grid.pptx)
+
+---
+
+### 22 · Hachiware Corkboard Scrapbook
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 19.07 MB
+- **Chuyển cảnh đặc trưng:** Bảng ghim gỗ kraft (`#D8B78E`), ảnh Polaroid nghiêng góc & giấy ghi chú dán ghim (`4` biểu đồ)
+- **Hợp dùng cho:** Nhật ký dự án, kỷ niệm lớp/CLB, sáng tạo nội dung & brainstorm
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 22](release/previews/01_Chiikawa_Flagship/22_Hachiware_Corkboard_Scrapbook/demo.gif) | ![Contact Sheet 22](release/previews/01_Chiikawa_Flagship/22_Hachiware_Corkboard_Scrapbook/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 22_Hachiware_Corkboard_Scrapbook.pptx (19.07 MB)](release/01_Chiikawa_Flagship/22_Hachiware_Corkboard_Scrapbook.pptx)
+
+---
+
+### 23 · Chiikawa Snowglobe Winter
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 26.17 MB
+- **Chuyển cảnh đặc trưng:** Quả cầu tuyết mùa đông (`#17324D` / `#C42B3B`), hiệu ứng hạt tuyết & khung lễ hội ấm áp (`4` biểu đồ)
+- **Hợp dùng cho:** Tổng kết cuối năm, sự kiện Giáng Sinh – mùa đông, tri ân thành viên
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 23](release/previews/01_Chiikawa_Flagship/23_Chiikawa_Snowglobe_Winter/demo.gif) | ![Contact Sheet 23](release/previews/01_Chiikawa_Flagship/23_Chiikawa_Snowglobe_Winter/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 23_Chiikawa_Snowglobe_Winter.pptx (26.17 MB)](release/01_Chiikawa_Flagship/23_Chiikawa_Snowglobe_Winter.pptx)
+
+---
+
+### 24 · Usagi Arcade Pixel Quest
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 30.00 MB
+- **Chuyển cảnh đặc trưng:** Giao diện Gameboy RPG 8-bit biểu tượng Usagi, thanh máu/XP pixel & `44` GIF động siêu vui (`4` biểu đồ)
+- **Hợp dùng cho:** Gamification bài giảng, hackathon, game design & thuyết trình năng động
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 24](release/previews/01_Chiikawa_Flagship/24_Usagi_Arcade_Pixel_Quest/demo.gif) | ![Contact Sheet 24](release/previews/01_Chiikawa_Flagship/24_Usagi_Arcade_Pixel_Quest/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 24_Usagi_Arcade_Pixel_Quest.pptx (30.00 MB)](release/01_Chiikawa_Flagship/24_Usagi_Arcade_Pixel_Quest.pptx)
+
+---
+
+### 25 · Furuhonya Open Book
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 17.58 MB
+- **Chuyển cảnh đặc trưng:** Trang sách mở hai nửa gáy vải đại diện Furuhonya, ruy-băng đánh dấu trang & `4` biểu đồ
+- **Hợp dùng cho:** Điểm sách, Ngữ văn, nghiên cứu tài liệu & nhật ký đọc
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 25](release/previews/01_Chiikawa_Flagship/25_Furuhonya_Open_Book/demo.gif) | ![Contact Sheet 25](release/previews/01_Chiikawa_Flagship/25_Furuhonya_Open_Book/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 25_Furuhonya_Open_Book.pptx (17.58 MB)](release/01_Chiikawa_Flagship/25_Furuhonya_Open_Book.pptx)
+
+---
+
+### 26 · Chiikawa Social Chat UI
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 17.88 MB
+- **Chuyển cảnh đặc trưng:** Giao diện khung chat tin nhắn tím pastel hiện đại, bong bóng hội thoại & `4` biểu đồ
+- **Hợp dùng cho:** Truyền thông mạng xã hội, chiến dịch cộng đồng, UX/UI & giới thiệu nhóm
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 26](release/previews/01_Chiikawa_Flagship/26_Chiikawa_Social_Chat_UI/demo.gif) | ![Contact Sheet 26](release/previews/01_Chiikawa_Flagship/26_Chiikawa_Social_Chat_UI/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 26_Chiikawa_Social_Chat_UI.pptx (17.88 MB)](release/01_Chiikawa_Flagship/26_Chiikawa_Social_Chat_UI.pptx)
+
+---
+
+### 27 · Shisa Ramen Night Market
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 24.95 MB
+- **Chuyển cảnh đặc trưng:** Phố đêm lễ hội Matsuri & đèn lồng ramen Shisa–Kurimanju ấm áp (`4` biểu đồ)
+- **Hợp dùng cho:** Dự án F&B, ẩm thực đường phố, văn hóa Nhật Bản & sự kiện hội chợ
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 27](release/previews/01_Chiikawa_Flagship/27_Shisa_Ramen_Night_Market/demo.gif) | ![Contact Sheet 27](release/previews/01_Chiikawa_Flagship/27_Shisa_Ramen_Night_Market/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 27_Shisa_Ramen_Night_Market.pptx (24.95 MB)](release/01_Chiikawa_Flagship/27_Shisa_Ramen_Night_Market.pptx)
+
+---
+
+### 28 · Momonga Vanity Mirror
+- **Số slide:** 22 slide (16:9) · **Dung lượng:** 12.83 MB
+- **Chuyển cảnh đặc trưng:** Phong cách Coquette gương trang điểm hồng phấn nhẹ nhàng, khung vòm mềm mại (`4` biểu đồ)
+- **Hợp dùng cho:** Mỹ phẩm, làm đẹp, thời trang nữ tính, portfolio cá nhân
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 28](release/previews/01_Chiikawa_Flagship/28_Momonga_Vanity_Mirror/demo.gif) | ![Contact Sheet 28](release/previews/01_Chiikawa_Flagship/28_Momonga_Vanity_Mirror/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 28_Momonga_Vanity_Mirror.pptx (12.83 MB)](release/01_Chiikawa_Flagship/28_Momonga_Vanity_Mirror.pptx)
+
+---
+
+### 29 · Chiikawa Subway Journey
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 18.49 MB
+- **Chuyển cảnh đặc trưng:** Bản đồ tuyến tàu điện ngầm Tokyo & bảng chỉ dẫn trạm dừng trượt tuyến tính (`4` biểu đồ)
+- **Hợp dùng cho:** Lộ trình phát triển sản phẩm, hành trình khách hàng & kế hoạch dài hạn
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 29](release/previews/01_Chiikawa_Flagship/29_Chiikawa_Subway_Journey/demo.gif) | ![Contact Sheet 29](release/previews/01_Chiikawa_Flagship/29_Chiikawa_Subway_Journey/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 29_Chiikawa_Subway_Journey.pptx (18.49 MB)](release/01_Chiikawa_Flagship/29_Chiikawa_Subway_Journey.pptx)
+
+---
+
+### 30 · Chiikawa Swiss Thesis Pro
+- **Số slide:** 26 slide (16:9) · **Dung lượng:** 18.25 MB
+- **Chuyển cảnh đặc trưng:** Lưới Thụy Sĩ học thuật nền trắng sắc nét kết hợp Chiikawa tối giản + `6` biểu đồ chuyên sâu
+- **Hợp dùng cho:** Bảo vệ khóa luận tốt nghiệp, đồ án nghiên cứu khoa học & báo cáo học thuật
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 30](release/previews/01_Chiikawa_Flagship/30_Chiikawa_Swiss_Thesis_Pro/demo.gif) | ![Contact Sheet 30](release/previews/01_Chiikawa_Flagship/30_Chiikawa_Swiss_Thesis_Pro/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 30_Chiikawa_Swiss_Thesis_Pro.pptx (18.25 MB)](release/01_Chiikawa_Flagship/30_Chiikawa_Swiss_Thesis_Pro.pptx)
+
+---
+
 <a id="02_aesthetic_and_domains"></a>
-## 02 · Aesthetic & Đa chủ đề (20 mẫu)
+## 02 · Ngành nghề & Aesthetic (20 mẫu)
 
 ### 31 · Apex Executive Business
 - **Số slide:** 25 slide (16:9) · **Dung lượng:** 5.83 MB
@@ -467,7 +662,7 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/
 ---
 
 <a id="03_cozy_cats"></a>
-## 03 · Mèo Cute Cozy (5 mẫu)
+## 03 · Mèo Cute Cozy (10 mẫu)
 
 ### 51 · Cat Cafe Cozy Vibe — Quán Cafe Mèo Bình Yên
 - **Số slide:** 24 slide (16:9) · **Dung lượng:** 4.95 MB
@@ -482,6 +677,19 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/
 
 ---
 
+### 52 · Raining Night Cat Window — Đêm Mưa Bên Cửa Sổ
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 5.39 MB
+- **Phong cách Cozy Cats 2D:** Khung cửa sổ kính mưa xanh đêm (`#162231`) + ánh đèn vàng ấm, tranh mèo ngắm mưa 2D & `14` GIF mèo cute
+- **Hợp dùng cho:** Chăm sóc giấc ngủ, tâm lý học, viết lách & câu chuyện thư giãn cuối ngày
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 52](release/previews/03_Cozy_Cats/52_Raining_Night_Cat_Window/demo.gif) | ![Contact Sheet 52](release/previews/03_Cozy_Cats/52_Raining_Night_Cat_Window/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 52_Raining_Night_Cat_Window.pptx (5.39 MB)](release/03_Cozy_Cats/52_Raining_Night_Cat_Window.pptx)
+
+---
+
 ### 53 · Book Cat Library — Kệ Sách Của Mèo Con
 - **Số slide:** 24 slide (16:9) · **Dung lượng:** 5.22 MB
 - **Phong cách Cozy Cats 2D:** Sách mở gáy vải kem giấy & tab phân chương, tranh mèo đọc sách màu nước 2D + 14 GIF mèo cute
@@ -492,6 +700,45 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/
 | ![Demo 53](release/previews/03_Cozy_Cats/53_Book_Cat_Library/demo.gif) | ![Contact Sheet 53](release/previews/03_Cozy_Cats/53_Book_Cat_Library/contact_sheet.jpg) |
 
 [Tải file (.pptx) — 53_Book_Cat_Library.pptx (5.22 MB)](release/03_Cozy_Cats/53_Book_Cat_Library.pptx)
+
+---
+
+### 54 · Autumn Camp Forest — Cắm Trại Rừng Thu
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 4.81 MB
+- **Phong cách Cozy Cats 2D:** Bưu thiếp dã ngoại cam lá phong (`#D96B43`) & tem bưu điện, tranh mèo 2D sưởi lửa trại + `14` GIF mèo cute
+- **Hợp dùng cho:** Kế hoạch team building, cắm trại dã ngoại, hoạt động ngoại khóa & du lịch thu
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 54](release/previews/03_Cozy_Cats/54_Autumn_Camp_Forest/demo.gif) | ![Contact Sheet 54](release/previews/03_Cozy_Cats/54_Autumn_Camp_Forest/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 54_Autumn_Camp_Forest.pptx (4.81 MB)](release/03_Cozy_Cats/54_Autumn_Camp_Forest.pptx)
+
+---
+
+### 55 · Winter Fireplace Warmth — Lò Sưởi Đêm Đông
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 5.11 MB
+- **Phong cách Cozy Cats 2D:** Khung lò sưởi vòm đỏ đất – xanh thông ấm áp, tranh mèo 2D bên lò sưởi tuyết rơi + `14` GIF mèo cute
+- **Hợp dùng cho:** Kế hoạch mùa lễ hội cuối năm, quà tặng gia đình & tổng kết ấm cúng
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 55](release/previews/03_Cozy_Cats/55_Winter_Fireplace_Warmth/demo.gif) | ![Contact Sheet 55](release/previews/03_Cozy_Cats/55_Winter_Fireplace_Warmth/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 55_Winter_Fireplace_Warmth.pptx (5.11 MB)](release/03_Cozy_Cats/55_Winter_Fireplace_Warmth.pptx)
+
+---
+
+### 56 · Cat And Plants Garden — Vườn Mơ Giữa Lòng Đất
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 6.33 MB
+- **Phong cách Cozy Cats 2D:** Nhà kính thực vật xanh rêu – kem bạc hà (`#2F5D46`), tranh mèo 2D giữa chậu cây xanh + `14` GIF mèo cute
+- **Hợp dùng cho:** Chăm sóc cây xanh trong nhà, lối sống xanh, nông nghiệp đô thị & bảo vệ môi trường
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 56](release/previews/03_Cozy_Cats/56_Cat_And_Plants_Garden/demo.gif) | ![Contact Sheet 56](release/previews/03_Cozy_Cats/56_Cat_And_Plants_Garden/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 56_Cat_And_Plants_Garden.pptx (6.33 MB)](release/03_Cozy_Cats/56_Cat_And_Plants_Garden.pptx)
 
 ---
 
@@ -534,9 +781,22 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Powerpoint-template/
 
 ---
 
+### 60 · Starlight Dream Lighthouse — Hải Đăng & Giấc Mơ Sao
+- **Số slide:** 24 slide (16:9) · **Dung lượng:** 4.37 MB
+- **Phong cách Cozy Cats 2D:** Bản đồ chòm sao xanh biển đêm (`#0E1E32`) & chùm sáng hải đăng vàng, tranh mèo 2D ngắm sao + `14` GIF mèo cute
+- **Hợp dùng cho:** Định hướng mục tiêu dài hạn, kỹ năng sống, thiên văn & truyền cảm hứng
+
+| Demo chuyển cảnh | Toàn cảnh các slide |
+| :---: | :---: |
+| ![Demo 60](release/previews/03_Cozy_Cats/60_Starlight_Dream_Lighthouse/demo.gif) | ![Contact Sheet 60](release/previews/03_Cozy_Cats/60_Starlight_Dream_Lighthouse/contact_sheet.jpg) |
+
+[Tải file (.pptx) — 60_Starlight_Dream_Lighthouse.pptx (4.37 MB)](release/03_Cozy_Cats/60_Starlight_Dream_Lighthouse.pptx)
+
+---
+
 ## Font chữ tiếng Việt & Bản quyền phi thương mại
 
 - Thư mục [`fonts/`](fonts/) đính kèm sẵn toàn bộ font tiếng Việt mã nguồn mở **SIL Open Font License (OFL)** cùng tệp giấy phép `OFL.txt`.
-- **Tuyên bố phi thương mại:** Toàn bộ 40 template được chia sẻ miễn phí 100% cho học tập, giảng dạy và cộng đồng — không sử dụng cho mục đích bán thương mại dưới mọi hình thức.
-  - **Chiikawa Flagship (`01`–`15`):** Bản quyền nhân vật thuộc tác giả **Nagano**; tài nguyên sưu tầm phi thương mại từ [chiikawawallpaper.com](https://chiikawawallpaper.com/).
-  - **Ngành nghề & Aesthetic (`31`–`50`) & Mèo Cute Cozy (`51`, `53`, `57`, `58`, `59`):** Kết hợp tranh 2D chọn lọc, ảnh/video nền ambient CC/phi thương mại và biểu đồ vector/Excel dựng sẵn.
+- **Tuyên bố phi thương mại:** Toàn bộ 60 template được chia sẻ miễn phí 100% cho học tập, giảng dạy và cộng đồng — không sử dụng cho mục đích bán thương mại dưới mọi hình thức.
+  - **Chiikawa Flagship (`01`–`30`):** Bản quyền nhân vật thuộc tác giả **Nagano**; tài nguyên sưu tầm phi thương mại từ [chiikawawallpaper.com](https://chiikawawallpaper.com/).
+  - **Ngành nghề & Aesthetic (`31`–`50`) & Mèo Cute Cozy (`51`–`60`):** Kết hợp tranh 2D chọn lọc, ảnh/video nền ambient CC/phi thương mại và biểu đồ vector/Excel dựng sẵn.
